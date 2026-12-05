@@ -185,7 +185,7 @@ foreach ($Profile in $Profiles) {
 
     $LastUse = if ($Profile.LastUseTime) {
 
-        ([datetime]::FromFileTime($Profile.LastUseTime))
+        ($Profile.LastUseTime)
 
     }
     else {
