@@ -1,4 +1,4 @@
-```powershell
+
 # ==========================================
 # MSP PC Replacement Toolkit v1.1
 # Start-Migration.ps1
@@ -334,4 +334,4 @@ Write-Host "CurrentJob.txt contains:"
 Write-Host $RelativeJobPath -ForegroundColor Cyan
 
 Write-Host ""
-```
+

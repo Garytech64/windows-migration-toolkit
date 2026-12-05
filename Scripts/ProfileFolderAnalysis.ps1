@@ -1,4 +1,4 @@
-powershell id="6n4k1a"
+
 # ==========================================
 # Profile Folder Analysis
 # GaryTech Migration Toolkit
@@ -250,5 +250,6 @@ Write-Host " Analysis Complete"
 Write-Host "====================================="
 Write-Host ""
 
-Write-Host "Prof
+Write-Host "Profile analysis report saved to:"
+Write-Host $ReportPath
 

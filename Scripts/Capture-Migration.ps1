@@ -1,4 +1,4 @@
-powershell
+
 # ==========================================
 # MSP PC Replacement Toolkit
 # Capture-Migration.ps1
